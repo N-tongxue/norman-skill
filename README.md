@@ -48,16 +48,16 @@ The project focuses on real-world research scenarios and provides reusable Skill
 目前已经上线的 Skill：  
 Currently available Skills:
 
-| Skill | 功能 / Purpose | 使用说明 / Guide |
-|---|---|---|
-| [norman-fig2ppt](norman-fig2ppt/) · v1.3.1 | 论文图片转为可编辑 PowerPoint 图形 / Convert paper figures into editable PowerPoint shapes | [中英说明 / Bilingual guide](norman-fig2ppt/README.md) |
-| [norman-paper-reading](norman-paper-reading/) · v1.4.0 | 研究过程重建、批判性证据审查、逐图精读与科研创新规划 / Research reconstruction, critical evidence evaluation, figure-by-figure analysis, and research innovation planning | [中英说明 / Bilingual guide](norman-paper-reading/README.md) |
-| [norman-research-idea](norman-research-idea/) · v2.0.0 | 文献核查、创新点评估与可执行研究方案设计 / Literature review, novelty assessment, and actionable research proposal design | [中英说明 / Bilingual guide](norman-research-idea/README.md) |
-| [norman-paper2ppt](norman-paper2ppt/) · v1.1.0 | 学术论文转中文研究汇报 PPT，含原文图、可选讲稿及可编辑版本 / Turn academic papers into Chinese research presentations with original figures, optional speaker notes and editable output | [中英说明 / Bilingual guide](norman-paper2ppt/README.md) |
-| [norman-humanize](norman-humanize/) · v1.3.2 | 中英文写作去 AI 痕迹，保留原意与文风，支持可见增删和 Word 真实修订 / Edit Chinese and English prose while preserving meaning and voice, with visible edits and real Word tracked changes | [中英说明 / Bilingual guide](norman-humanize/README.md) |
-| [norman-manuscript-audit](norman-manuscript-audit/) | 论文投稿前校对、图文排版及参考文献检查 / Pre-submission proofreading, layout review, and reference checks | [中英说明 / Bilingual guide](norman-manuscript-audit/README.md) |
-| [norman-anti-defensive](norman-anti-defensive/) · v1.0.0 | 精简论文中过度防御性的措辞，保留证据强度、适用范围和作者文风 / Remove unnecessary defensive phrasing from manuscripts while preserving the strength and scope of claims and the author's voice | [中英说明 / Bilingual guide](norman-anti-defensive/README.md) |
-| [norman-figure](norman-figure/) · v2.0.0 | 科研绘图、矢量 PDF 组版与图件质检 / Scientific plotting, vector PDF assembly, and figure quality checks | [中英说明 / Bilingual guide](norman-figure/README.md) |
+| Skill | 功能 / Purpose | 使用说明 / Guide | 下载与使用 / Download & Use |
+|---|---|---|---|
+| [norman-fig2ppt](norman-fig2ppt/) · v1.3.1 | 论文图片转为可编辑 PowerPoint 图形 / Convert paper figures into editable PowerPoint shapes | [中英说明 / Bilingual guide](norman-fig2ppt/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-fig2ppt-v1.3.1.zip) |
+| [norman-paper-reading](norman-paper-reading/) · v1.4.0 | 研究过程重建、批判性证据审查、逐图精读与科研创新规划 / Research reconstruction, critical evidence evaluation, figure-by-figure analysis, and research innovation planning | [中英说明 / Bilingual guide](norman-paper-reading/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-paper-reading-v1.4.0.zip) |
+| [norman-research-idea](norman-research-idea/) · v2.0.0 | 文献核查、创新点评估与可执行研究方案设计 / Literature review, novelty assessment, and actionable research proposal design | [中英说明 / Bilingual guide](norman-research-idea/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-research-idea-v2.0.0.zip) |
+| [norman-paper2ppt](norman-paper2ppt/) · v1.1.0 | 学术论文转中文研究汇报 PPT，含原文图、可选讲稿及可编辑版本 / Turn academic papers into Chinese research presentations with original figures, optional speaker notes and editable output | [中英说明 / Bilingual guide](norman-paper2ppt/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-paper2ppt-v1.1.0.zip) |
+| [norman-humanize](norman-humanize/) · v1.3.2 | 中英文写作去 AI 痕迹，保留原意与文风，支持可见增删和 Word 真实修订 / Edit Chinese and English prose while preserving meaning and voice, with visible edits and real Word tracked changes | [中英说明 / Bilingual guide](norman-humanize/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-humanize-v1.3.2.zip) |
+| [norman-manuscript-audit](norman-manuscript-audit/) | 论文投稿前校对、图文排版及参考文献检查 / Pre-submission proofreading, layout review, and reference checks | [中英说明 / Bilingual guide](norman-manuscript-audit/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-manuscript-audit.zip) |
+| [norman-anti-defensive](norman-anti-defensive/) · v1.0.0 | 精简论文中过度防御性的措辞，保留证据强度、适用范围和作者文风 / Remove unnecessary defensive phrasing from manuscripts while preserving the strength and scope of claims and the author's voice | [中英说明 / Bilingual guide](norman-anti-defensive/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-anti-defensive-v1.0.0.zip) |
+| [norman-figure](norman-figure/) · v2.0.0 | 科研绘图、矢量 PDF 组版与图件质检 / Scientific plotting, vector PDF assembly, and figure quality checks | [中英说明 / Bilingual guide](norman-figure/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) |
 
 ### 下载与安装 | Download and Install
 
