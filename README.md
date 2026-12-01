@@ -50,6 +50,7 @@ Currently available Skills:
 
 | Skill | 功能 / Purpose | 使用说明 / Guide |
 |---|---|---|
+| [norman-figure](norman-figure/) · v2.0.0 | 科研绘图、矢量 PDF 组版与图件质检 / Scientific plotting, vector PDF assembly, and figure quality checks | [中英说明 / Bilingual guide](norman-figure/README.md) |
 | [norman-fig2ppt](norman-fig2ppt/) · v1.3.1 | 论文图片转为可编辑 PowerPoint 图形 / Convert paper figures into editable PowerPoint shapes | [中英说明 / Bilingual guide](norman-fig2ppt/README.md) |
 | [norman-paper-reading](norman-paper-reading/) · v1.4.0 | 研究过程重建、批判性证据审查、逐图精读与科研创新规划 / Research reconstruction, critical evidence evaluation, figure-by-figure analysis, and research innovation planning | [中英说明 / Bilingual guide](norman-paper-reading/README.md) |
 | [norman-research-idea](norman-research-idea/) · v2.0.0 | 文献核查、创新点评估与可执行研究方案设计 / Literature review, novelty assessment, and actionable research proposal design | [中英说明 / Bilingual guide](norman-research-idea/README.md) |
@@ -78,13 +79,33 @@ The AI assistant can follow the repository instructions to download, install, an
 
 **📦 手动安装 | Manual Installation**
 
-完整的本地技能位于 [norman-fig2ppt/](norman-fig2ppt/)、[norman-paper-reading/](norman-paper-reading/)、[norman-research-idea/](norman-research-idea/)、[norman-paper2ppt/](norman-paper2ppt/)、[norman-humanize/](norman-humanize/)、[norman-manuscript-audit/](norman-manuscript-audit/) 和 [norman-anti-defensive/](norman-anti-defensive/)。各技能的系统支持与使用要求见对应目录的中英双语说明。
+完整的本地技能位于 [norman-figure/](norman-figure/)、[norman-fig2ppt/](norman-fig2ppt/)、[norman-paper-reading/](norman-paper-reading/)、[norman-research-idea/](norman-research-idea/)、[norman-paper2ppt/](norman-paper2ppt/)、[norman-humanize/](norman-humanize/)、[norman-manuscript-audit/](norman-manuscript-audit/) 和 [norman-anti-defensive/](norman-anti-defensive/)。各技能的系统支持与使用要求见对应目录的中英双语说明。
 
-The complete local skills are available in [norman-fig2ppt/](norman-fig2ppt/), [norman-paper-reading/](norman-paper-reading/), [norman-research-idea/](norman-research-idea/), [norman-paper2ppt/](norman-paper2ppt/), [norman-humanize/](norman-humanize/), [norman-manuscript-audit/](norman-manuscript-audit/), and [norman-anti-defensive/](norman-anti-defensive/). See each bilingual README for supported systems and requirements.
+The complete local skills are available in [norman-figure/](norman-figure/), [norman-fig2ppt/](norman-fig2ppt/), [norman-paper-reading/](norman-paper-reading/), [norman-research-idea/](norman-research-idea/), [norman-paper2ppt/](norman-paper2ppt/), [norman-humanize/](norman-humanize/), [norman-manuscript-audit/](norman-manuscript-audit/), and [norman-anti-defensive/](norman-anti-defensive/). See each bilingual README for supported systems and requirements.
+
+安装 `norman-figure` 时，请下载[完整编译版 ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip)，解压后复制其中的 `norman-figure` 文件夹。
+
+To install `norman-figure`, download the [compiled ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip), extract it, and copy the enclosed `norman-figure` folder.
 
 通过仓库的 **Code → Download ZIP** 下载并解压后，将需要的完整技能文件夹复制到支持 `SKILL.md` 的 AI 助手技能目录。不要只下载 `SKILL.md` 或单个可执行文件。
 
 Download this repository using **Code → Download ZIP**, extract it, and copy the complete skill folder you need into the skills directory of an AI assistant supporting `SKILL.md`. Keep all bundled files together.
+
+## 🎨 科研绘图与图件质检 | Scientific Plotting and Figure Quality Checks
+
+[norman-figure v2.0.0](norman-figure/) 根据数据关系和面板用途匹配已发表图件，支持从 CSV 绘制统计图、组装矢量 PDF 面板、检查图件，以及导出可复用的 Python 源码和 R 样式。
+
+[norman-figure v2.0.0](norman-figure/) matches published figures by data relationships and panel roles. It plots statistical charts from CSV, assembles vector PDF panels, audits figures, and exports reusable Python sources and R styles.
+
+```text
+请用 $norman-figure 根据 measurements.csv 绘制配对变化，标明观测单位，交付 PDF 和可复用代码。
+```
+
+支持 Windows x64、macOS Intel 和 Apple Silicon、Linux x64 和 ARM64。[下载编译版](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) · [中英使用说明](norman-figure/README.md)
+
+Available for Windows x64, macOS Intel and Apple Silicon, and Linux x64 and ARM64. [Download the compiled package](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) · [Bilingual guide](norman-figure/README.md)
+
+---
 
 ## 🎨 论文图片矢量化 | Paper Figure Vectorization
 
