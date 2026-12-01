@@ -79,13 +79,13 @@ The AI assistant can follow the repository instructions to download, install, an
 
 **📦 手动安装 | Manual Installation**
 
-完整的本地技能位于 [norman-figure/](norman-figure/)、[norman-fig2ppt/](norman-fig2ppt/)、[norman-paper-reading/](norman-paper-reading/)、[norman-research-idea/](norman-research-idea/)、[norman-paper2ppt/](norman-paper2ppt/)、[norman-humanize/](norman-humanize/)、[norman-manuscript-audit/](norman-manuscript-audit/) 和 [norman-anti-defensive/](norman-anti-defensive/)。各技能的系统支持与使用要求见对应目录的中英双语说明。
+完整的本地技能位于 [norman-fig2ppt/](norman-fig2ppt/)、[norman-paper-reading/](norman-paper-reading/)、[norman-research-idea/](norman-research-idea/)、[norman-paper2ppt/](norman-paper2ppt/)、[norman-humanize/](norman-humanize/)、[norman-manuscript-audit/](norman-manuscript-audit/)、[norman-anti-defensive/](norman-anti-defensive/) 和 [norman-figure/](norman-figure/)。各技能的系统支持与使用要求见对应目录的中英双语说明。
 
-The complete local skills are available in [norman-figure/](norman-figure/), [norman-fig2ppt/](norman-fig2ppt/), [norman-paper-reading/](norman-paper-reading/), [norman-research-idea/](norman-research-idea/), [norman-paper2ppt/](norman-paper2ppt/), [norman-humanize/](norman-humanize/), [norman-manuscript-audit/](norman-manuscript-audit/), and [norman-anti-defensive/](norman-anti-defensive/). See each bilingual README for supported systems and requirements.
+The complete local skills are available in [norman-fig2ppt/](norman-fig2ppt/), [norman-paper-reading/](norman-paper-reading/), [norman-research-idea/](norman-research-idea/), [norman-paper2ppt/](norman-paper2ppt/), [norman-humanize/](norman-humanize/), [norman-manuscript-audit/](norman-manuscript-audit/), [norman-anti-defensive/](norman-anti-defensive/), and [norman-figure/](norman-figure/). See each bilingual README for supported systems and requirements.
 
-安装 `norman-figure` 时，请下载[完整编译版 ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip)，解压后复制其中的 `norman-figure` 文件夹。
+单独安装 `norman-figure` 时，也可以下载[完整编译版 ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip)，解压后复制其中的 `norman-figure` 文件夹。
 
-To install `norman-figure`, download the [compiled ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip), extract it, and copy the enclosed `norman-figure` folder.
+To install `norman-figure` on its own, you can download the [compiled ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip), extract it, and copy the enclosed `norman-figure` folder.
 
 通过仓库的 **Code → Download ZIP** 下载并解压后，将需要的完整技能文件夹复制到支持 `SKILL.md` 的 AI 助手技能目录。不要只下载 `SKILL.md` 或单个可执行文件。
 

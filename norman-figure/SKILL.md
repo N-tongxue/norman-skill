@@ -14,8 +14,6 @@ For every new figure or substantial redesign, use reference matching and design 
 
 ## Compiled offline helpers
 
-If the skill folder has no executables yet, download and extract the [full compiled ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) and use the extracted skill directory.
-
 Choose `norman-figure.exe` on Windows x64, `norman-figure-macos-arm64` on Apple Silicon, `norman-figure-macos-x64` on Intel Mac, or `norman-figure-linux-arm64` / `norman-figure-linux-x64` on glibc Linux. Treat the command examples below as arguments to that executable. Run it by its full path and keep relative input and output paths in the working directory for the task.
 
 | Command | Purpose |

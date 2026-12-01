@@ -8,10 +8,6 @@ Design, assemble, and audit reproducible scientific figures from real data. The 
 
 ## 安装 / Installation
 
-下载[完整编译版 ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip)，解压得到含五个可执行文件和说明的技能目录。
-
-Download the [compiled ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) and extract the skill folder with all five executables and documentation.
-
 将完整的 `norman-figure` 文件夹放入支持 `SKILL.md` 的客户端技能目录。可以直接输入“使用 `$norman-figure` 根据 measurements.csv 绘制配对变化，标注观测单位，交付 PDF 和可复用代码。”
 
 Copy the complete `norman-figure` folder into your client’s skill directory. For example, ask “Use `$norman-figure` to plot paired changes from measurements.csv, label the observation unit, and deliver a PDF and reusable code.”
