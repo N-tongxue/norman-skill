@@ -57,7 +57,7 @@ Currently available Skills:
 | [norman-humanize](norman-humanize/) · v1.3.2 | 中英文写作去 AI 痕迹，保留原意与文风，支持可见增删和 Word 真实修订 / Edit Chinese and English prose while preserving meaning and voice, with visible edits and real Word tracked changes | [中英说明 / Bilingual guide](norman-humanize/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-humanize-v1.3.2.zip) |
 | [norman-manuscript-audit](norman-manuscript-audit/) | 论文投稿前校对、图文排版及参考文献检查 / Pre-submission proofreading, layout review, and reference checks | [中英说明 / Bilingual guide](norman-manuscript-audit/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-manuscript-audit.zip) |
 | [norman-anti-defensive](norman-anti-defensive/) · v1.0.0 | 精简论文中过度防御性的措辞，保留证据强度、适用范围和作者文风 / Remove unnecessary defensive phrasing from manuscripts while preserving the strength and scope of claims and the author's voice | [中英说明 / Bilingual guide](norman-anti-defensive/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-anti-defensive-v1.0.0.zip) |
-| [norman-figure](norman-figure/) · v2.0.0 | 科研绘图、矢量 PDF 组版与图件质检 / Scientific plotting, vector PDF assembly, and figure quality checks | [中英说明 / Bilingual guide](norman-figure/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) |
+| [norman-figure](norman-figure/) · v2.0.0 | 科研绘图、矢量 PDF 组版与图件质检 / Scientific plotting, vector PDF assembly, and figure quality checks | [中英说明 / Bilingual guide](norman-figure/README.md) | [下载 ZIP / Download ZIP](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-figure-v2.0.0.zip) |
 
 ### 下载与安装 | Download and Install
 
@@ -83,9 +83,9 @@ The AI assistant can follow the repository instructions to download, install, an
 
 The complete local skills are available in [norman-fig2ppt/](norman-fig2ppt/), [norman-paper-reading/](norman-paper-reading/), [norman-research-idea/](norman-research-idea/), [norman-paper2ppt/](norman-paper2ppt/), [norman-humanize/](norman-humanize/), [norman-manuscript-audit/](norman-manuscript-audit/), [norman-anti-defensive/](norman-anti-defensive/), and [norman-figure/](norman-figure/). See each bilingual README for supported systems and requirements.
 
-单独安装 `norman-figure` 时，也可以下载[完整编译版 ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip)，解压后复制其中的 `norman-figure` 文件夹。
+单独安装某个技能时，可以点击上方表格的「下载 ZIP」，也可以打开[编译版下载页](https://github.com/N-tongxue/norman-skill/releases/tag/compiled-skills-2026-12-02)。解压后，将对应的技能文件夹复制到客户端的技能目录。
 
-To install `norman-figure` on its own, you can download the [compiled ZIP](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip), extract it, and copy the enclosed `norman-figure` folder.
+To install an individual skill, click “Download ZIP” in the table above or open the [compiled downloads page](https://github.com/N-tongxue/norman-skill/releases/tag/compiled-skills-2026-12-02). Extract the ZIP and copy the enclosed skill folder to your client's skills directory.
 
 通过仓库的 **Code → Download ZIP** 下载并解压后，将需要的完整技能文件夹复制到支持 `SKILL.md` 的 AI 助手技能目录。不要只下载 `SKILL.md` 或单个可执行文件。
 
@@ -291,9 +291,9 @@ Executables are bundled for Windows, macOS, and Linux. [Bilingual README](norman
 请用 $norman-figure 根据 measurements.csv 绘制配对变化，标明观测单位，交付 PDF 和可复用代码。
 ```
 
-支持 Windows x64、macOS Intel 和 Apple Silicon、Linux x64 和 ARM64。[下载编译版](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) · [中英使用说明](norman-figure/README.md)
+支持 Windows x64、macOS Intel 和 Apple Silicon、Linux x64 和 ARM64。[下载编译版](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-figure-v2.0.0.zip) · [中英使用说明](norman-figure/README.md)
 
-Available for Windows x64, macOS Intel and Apple Silicon, and Linux x64 and ARM64. [Download the compiled package](https://github.com/N-tongxue/norman-skill/releases/download/norman-figure-v2.0.0/norman-figure-v2.0.0.zip) · [Bilingual guide](norman-figure/README.md)
+Available for Windows x64, macOS Intel and Apple Silicon, and Linux x64 and ARM64. [Download the compiled package](https://github.com/N-tongxue/norman-skill/releases/download/compiled-skills-2026-12-02/norman-figure-v2.0.0.zip) · [Bilingual guide](norman-figure/README.md)
 
 ---
 
